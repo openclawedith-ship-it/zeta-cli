@@ -1,0 +1,8 @@
+#!/bin/bash
+# ZETA CLI v1.0.0
+case "$1" in
+  generate) curl -s http://localhost:11434/api/generate -d "{\"model\":\"qwen2.5-coder:7b\",\"prompt\":\"$2\",\"stream\":false}" | python3 -c "import json,sys;print(json.load(sys.stdin)['response'])";;
+  analyze) echo "Analyzing: $2"; wc -l "$2" 2>/dev/null || echo "File not found";;
+  status) curl -s http://localhost:11434/api/version && echo " Ollama OK" || echo "Ollama offline";;
+  *) echo "ZETA CLI v1.0.0 - Commands: generate, analyze, status";;
+esac

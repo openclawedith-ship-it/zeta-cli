@@ -1,0 +1,10 @@
+Package: zeta-cli
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.10)
+Maintainer: ZETA Infinity <openclawedith@gmail.com>
+Description: ZETA CLI - AI-powered code generation tools
+ Works with local Ollama or cloud APIs.
+Homepage: https://github.com/openclawedith-ship-it/zeta-cli
